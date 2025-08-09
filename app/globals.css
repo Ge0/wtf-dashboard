@@ -1,8 +1,23 @@
+@import url("https://rsms.me/inter/font-files/InterVariable.woff2?v=4.1");
 @import "tailwindcss";
+
+
+/* Variable font Inter depuis rsms.me */
+@font-face {
+  font-family: "InterVariable";
+  src: url("https://rsms.me/inter/font-files/InterVariable.woff2?v=4.1") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --default-font-family: "InterVariable", system-ui, sans-serif;
+  --default-font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  --default-font-variation-settings: "slnt" 0, "wght" 400;
 }
 
 @theme inline {
@@ -22,5 +37,7 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--default-font-family);
+  font-feature-settings: var(--default-font-feature-settings, normal);
+  font-variation-settings: var(--default-font-variation-settings, normal);
 }
